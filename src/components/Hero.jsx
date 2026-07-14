@@ -5,7 +5,7 @@ export default function Hero() {
   return (
     <section
       id="home"
-      className="h-screen bg-[url('/img/homeBg.png')] bg-no-repeat bg-[length:100%_100%] bg-center relative flex flex-col overflow-hidden"
+      className="h-screen bg-[url('/img/homeBg.png')] bg-no-repeat bg-[length:100%_100%] bg-center relative flex flex-col overflow-hidden "
     >
       <div className="mt-[7.25rem]">
         <StatsTicker />

@@ -1,6 +1,6 @@
 //Navbar.jsx
 import { useState } from "react";
-import { NavLink } from "react-router-dom";
+import { NavLink, useLocation } from "react-router-dom";
 import { Menu, X } from "lucide-react";
 import { NAV_LINKS } from "../data/content";
 
@@ -11,7 +11,7 @@ export default function Navbar() {
     `text-[20px]  transition-colors hover:text-[#fcc32c] ${
       isActive ? "text-[#fcc32c]" : "text-[#f4f4f6]"
     }`;
-
+  const { pathname } = useLocation();
   return (
     <header className="absolute inset-x-0 top-0 z-40 w-full bg-transparent ">
       <nav className="flex w-full items-center justify-between pt-6 pb-5 md:py-9 page-px my-1 ">
@@ -22,6 +22,20 @@ export default function Navbar() {
             alt="Yatri Sathi"
             className="h-10 w-auto"
           />
+          {pathname === "/plans" && (
+            <>
+              <img
+                src="/logos/Line.svg"
+                alt="Yatri Sathi"
+                className="h-full w-auto ml-4"
+              />
+              <img
+                src="/logos/Plans.svg"
+                alt="Yatri Sathi"
+                className="h-full w-14 ml-4"
+              />
+            </>
+          )}
         </NavLink>
 
         {/* Desktop links (right) */}
