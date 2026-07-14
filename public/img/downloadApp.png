@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width">
+    <meta name="theme-color" content="#000000">
+    <meta name="generator" content="Astro v1.9.2">
+    <meta id="description" name="description" content="404">
+    <meta property="og:title" content="404">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:image" content="/WebsiteIcon.svg">
+    <meta property="og:description" content="Book a ride with Zero Commission | 100% Open Source">
+    <link rel="canonical" href="">
+    <link id="favicon" rel="icon" type="image/svg+xml" href="/YatriSathi-WebsiteIcon.svg">
+    <link rel="stylesheet" href="https://rsms.me/inter/inter.css">
+    <link rel="stylesheet" type="text/css" href="/style.css">
+    <link rel="stylesheet" type="text/css" href="/leaflet.css">
+    <link rel="stylesheet" type="text/css" href="/app.css">
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-9VWWWT00EL"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+      gtag("js", new Date());
+
+      gtag("config", "G-9VWWWT00EL");
+    </script>
+    <script>
+      !(function (f, b, e, v, n, t, s) {
+        if (f.fbq) return;
+        n = f.fbq = function () {
+          n.callMethod
+            ? n.callMethod.apply(n, arguments)
+            : n.queue.push(arguments);
+        };
+        if (!f._fbq) f._fbq = n;
+        n.push = n;
+        n.loaded = !0;
+        n.version = "2.0";
+        n.queue = [];
+        t = b.createElement(e);
+        t.async = !0;
+        t.src = v;
+        s = b.getElementsByTagName(e)[0];
+        s.parentNode.insertBefore(t, s);
+      })(
+        window,
+        document,
+        "script",
+        "https://connect.facebook.net/en_US/fbevents.js"
+      );
+      fbq("init", "581586863650859");
+      fbq("track", "PageView");
+    </script>
+    <title id="pageTitle">Yatri Saathi | 404</title>
+  <link rel="stylesheet" href="/assets/privacyPolicy.8c91f2bf.css" /><script>!(function(w,p,f,c){c=w[p]=Object.assign(w[p]||{},{"lib":"/~partytown/","debug":false});c[f]=(c[f]||[]).concat(["dataLayer.push"])})(window,'partytown','forward');/* Partytown 0.7.5 - MIT builder.io */
+!function(t,e,n,i,r,o,a,d,s,c,p,l){function u(){l||(l=1,"/"==(a=(o.lib||"/~partytown/")+(o.debug?"debug/":""))[0]&&(s=e.querySelectorAll('script[type="text/partytown"]'),i!=t?i.dispatchEvent(new CustomEvent("pt1",{detail:t})):(d=setTimeout(f,1e4),e.addEventListener("pt0",w),r?h(1):n.serviceWorker?n.serviceWorker.register(a+(o.swPath||"partytown-sw.js"),{scope:a}).then((function(t){t.active?h():t.installing&&t.installing.addEventListener("statechange",(function(t){"activated"==t.target.state&&h()}))}),console.error):f())))}function h(t){c=e.createElement(t?"script":"iframe"),t||(c.setAttribute("style","display:block;width:0;height:0;border:0;visibility:hidden"),c.setAttribute("aria-hidden",!0)),c.src=a+"partytown-"+(t?"atomics.js?v=0.7.5":"sandbox-sw.html?"+Date.now()),e.body.appendChild(c)}function f(n,r){for(w(),i==t&&(o.forward||[]).map((function(e){delete t[e.split(".")[0]]})),n=0;n<s.length;n++)(r=e.createElement("script")).innerHTML=s[n].innerHTML,e.head.appendChild(r);c&&c.parentNode.removeChild(c)}function w(){clearTimeout(d)}o=t.partytown||{},i==t&&(o.forward||[]).map((function(e){p=t,e.split(".").map((function(e,n,i){p=p[i[n]]=n+1<i.length?"push"==i[n+1]?[]:p[i[n]]||{}:function(){(t._ptf=t._ptf||[]).push(i,arguments)}}))})),"complete"==e.readyState?u():(t.addEventListener("DOMContentLoaded",u),t.addEventListener("load",u))}(window,document,navigator,top,window.crossOriginIsolated);</script></head><body>
+    <style>astro-island,astro-slot{display:contents}</style><script>(self.Astro=self.Astro||{}).load=a=>{(async()=>await(await a())())()},window.dispatchEvent(new Event("astro:load"));var l;{const c={0:t=>t,1:t=>JSON.parse(t,o),2:t=>new RegExp(t),3:t=>new Date(t),4:t=>new Map(JSON.parse(t,o)),5:t=>new Set(JSON.parse(t,o)),6:t=>BigInt(t),7:t=>new URL(t),8:t=>new Uint8Array(JSON.parse(t)),9:t=>new Uint16Array(JSON.parse(t)),10:t=>new Uint32Array(JSON.parse(t))},o=(t,s)=>{if(t===""||!Array.isArray(s))return s;const[e,n]=s;return e in c?c[e](n):void 0};customElements.get("astro-island")||customElements.define("astro-island",(l=class extends HTMLElement{constructor(){super(...arguments);this.hydrate=()=>{if(!this.hydrator||this.parentElement&&this.parentElement.closest("astro-island[ssr]"))return;const s=this.querySelectorAll("astro-slot"),e={},n=this.querySelectorAll("template[data-astro-template]");for(const r of n){const i=r.closest(this.tagName);!i||!i.isSameNode(this)||(e[r.getAttribute("data-astro-template")||"default"]=r.innerHTML,r.remove())}for(const r of s){const i=r.closest(this.tagName);!i||!i.isSameNode(this)||(e[r.getAttribute("name")||"default"]=r.innerHTML)}const a=this.hasAttribute("props")?JSON.parse(this.getAttribute("props"),o):{};this.hydrator(this)(this.Component,a,e,{client:this.getAttribute("client")}),this.removeAttribute("ssr"),window.removeEventListener("astro:hydrate",this.hydrate),window.dispatchEvent(new CustomEvent("astro:hydrate"))}}connectedCallback(){!this.hasAttribute("await-children")||this.firstChild?this.childrenConnectedCallback():new MutationObserver((s,e)=>{e.disconnect(),this.childrenConnectedCallback()}).observe(this,{childList:!0})}async childrenConnectedCallback(){window.addEventListener("astro:hydrate",this.hydrate);let s=this.getAttribute("before-hydration-url");s&&await import(s),this.start()}start(){const s=JSON.parse(this.getAttribute("opts")),e=this.getAttribute("client");if(Astro[e]===void 0){window.addEventListener(`astro:${e}`,()=>this.start(),{once:!0});return}Astro[e](async()=>{const n=this.getAttribute("renderer-url"),[a,{default:r}]=await Promise.all([import(this.getAttribute("component-url")),n?import(n):()=>()=>{}]),i=this.getAttribute("component-export")||"default";if(!i.includes("."))this.Component=a[i];else{this.Component=a;for(const d of i.split("."))this.Component=this.Component[d]}return this.hydrator=r,this.hydrate},s,this)}attributeChangedCallback(){this.hydrator&&this.hydrate()}},l.observedAttributes=["props"],l))}</script><astro-island uid="187c5o" component-url="/NotFound.bs.c94e5188.js" component-export="default" renderer-url="/client.bf9a0128.js" props="{}" ssr="" client="load" opts="{&quot;name&quot;:&quot;NotFound&quot;,&quot;value&quot;:true}" await-children=""><div class="h-[45rem] w-full bg-canvas flex flex-col items-center justify-center"><svg height="164" width="164" fill="none" viewBox="0 0 164 164" xmlns="http://www.w3.org/2000/svg"><path d="M29.7651 24.2936C33.0138 24.2936 35.6474 21.66 35.6474 18.4113C35.6474 15.1626 33.0138 12.5291 29.7651 12.5291C26.5164 12.5291 23.8828 15.1626 23.8828 18.4113C23.8828 21.66 26.5164 24.2936 29.7651 24.2936Z" fill="white"></path><path d="M154.894 31.9983V148.946C154.894 154.596 150.314 159.176 144.664 159.176H19.3399C13.6898 159.176 9.10938 154.596 9.10938 148.946V31.9983H154.894Z" fill="#EFEFEF"></path><path d="M9.10938 31.9983V15.054C9.10938 9.40362 13.6898 4.82349 19.3399 4.82349H144.664C150.314 4.82349 154.894 9.40362 154.894 15.054V31.9983H9.10938Z" fill="#F95353"></path><path d="M52.1674 24.2936C55.4162 24.2936 58.0497 21.66 58.0497 18.4113C58.0497 15.1626 55.4162 12.5291 52.1674 12.5291C48.9187 12.5291 46.2852 15.1626 46.2852 18.4113C46.2852 21.66 48.9187 24.2936 52.1674 24.2936Z" fill="white"></path><path d="M74.5698 24.2936C77.8185 24.2936 80.4521 21.66 80.4521 18.4113C80.4521 15.1626 77.8185 12.5291 74.5698 12.5291C71.3211 12.5291 68.6875 15.1626 68.6875 18.4113C68.6875 21.66 71.3211 24.2936 74.5698 24.2936Z" fill="white"></path><path d="M29.7651 24.2936C33.0138 24.2936 35.6474 21.66 35.6474 18.4113C35.6474 15.1626 33.0138 12.5291 29.7651 12.5291C26.5164 12.5291 23.8828 15.1626 23.8828 18.4113C23.8828 21.66 26.5164 24.2936 29.7651 24.2936Z" fill="white"></path><path d="M140.123 20.9818H91.8472C90.428 20.9818 89.2773 19.8324 89.2773 18.4119C89.2773 16.9915 90.428 15.842 91.8472 15.842H140.123C141.542 15.842 142.693 16.9915 142.693 18.4119C142.693 19.8324 141.542 20.9818 140.123 20.9818Z" fill="white"></path><path d="M137.294 143.653H26.7105C25.2913 143.653 24.1406 142.504 24.1406 141.084C24.1406 139.663 25.2913 138.514 26.7105 138.514H137.294C138.713 138.514 139.864 139.663 139.864 141.084C139.864 142.504 138.713 143.653 137.294 143.653Z" fill="#DDDEE0"></path><path d="M137.294 126.384H26.7105C25.2913 126.384 24.1406 125.235 24.1406 123.814C24.1406 122.394 25.2913 121.245 26.7105 121.245H137.294C138.713 121.245 139.864 122.394 139.864 123.814C139.864 125.235 138.713 126.384 137.294 126.384Z" fill="#DDDEE0"></path><path d="M137.294 109.118H26.7105C25.2913 109.118 24.1406 107.969 24.1406 106.548C24.1406 105.128 25.2913 103.978 26.7105 103.978H137.294C138.713 103.978 139.864 105.128 139.864 106.548C139.864 107.969 138.713 109.118 137.294 109.118Z" fill="#DDDEE0"></path><path d="M61.0667 75.3073C60.5186 74.7621 59.849 74.4852 59.0763 74.4852H54.8936V51.6492C54.8936 50.5615 54.5376 49.6433 53.8356 48.9172C53.1321 48.1911 52.1998 47.821 51.0655 47.821H49.869C49.222 47.821 48.5963 47.9623 48.0086 48.2448C47.4182 48.5302 46.9393 48.92 46.5946 49.3947L27.824 73.3664C27.2957 74.0275 27.0273 74.827 27.0273 75.7452V76.282C27.0273 77.3358 27.4059 78.2371 28.1532 78.9631C28.8962 79.6835 29.8059 80.0508 30.8569 80.0508H48.7305V87.8229C48.7305 88.6761 49.0271 89.4079 49.6133 89.9927C50.1996 90.5775 50.9285 90.8741 51.7831 90.8741C52.6321 90.8741 53.3694 90.5775 53.9754 89.9955C54.5843 89.4107 54.8936 88.679 54.8936 87.8229V80.0508H59.0763C59.8476 80.0508 60.5143 79.7853 61.061 79.2626C61.6105 78.7371 61.8888 78.076 61.8888 77.2991C61.8888 76.5278 61.6119 75.8582 61.0681 75.3102L61.0667 75.3073ZM48.7305 55.3982V74.4852H33.9279L48.7305 55.3982Z" fill="#48495B"></path><path d="M82.2125 47.5215C76.8531 47.5215 72.7015 49.5245 69.8721 53.4713C67.0695 57.3814 65.6484 62.721 65.6484 69.3461C65.6484 75.974 67.0695 81.3136 69.8721 85.2237C72.7015 89.1705 76.8531 91.1735 82.2125 91.1735C87.531 91.1735 91.6727 89.1705 94.5233 85.2237C97.3457 81.3136 98.7766 75.9712 98.7766 69.3461C98.7766 62.7238 97.3457 57.3814 94.5233 53.4713C91.6727 49.5245 87.531 47.5215 82.2125 47.5215ZM82.2125 85.4271C78.8463 85.4271 76.3347 84.054 74.5365 81.2288C72.7284 78.3895 71.8116 74.3919 71.8116 69.3461C71.8116 64.3398 72.7284 60.3648 74.5365 57.5255C76.3347 54.7003 78.8463 53.3273 82.2125 53.3273C85.5788 53.3273 88.0903 54.7003 89.8886 57.5255C91.6953 60.362 92.6121 64.3398 92.6121 69.3461C92.6121 74.3947 91.6953 78.3923 89.8886 81.2288C88.0903 84.054 85.5788 85.4271 82.2125 85.4271Z" fill="#48495B"></path><path d="M136.162 75.3102L136.16 75.3073C135.612 74.7621 134.943 74.4852 134.17 74.4852H129.987V51.6492C129.987 50.5615 129.631 49.6433 128.929 48.9172C128.226 48.1911 127.294 47.821 126.159 47.821H124.963C124.316 47.821 123.69 47.9623 123.102 48.2448C122.512 48.5302 122.033 48.92 121.688 49.3947L102.918 73.3664C102.389 74.0275 102.121 74.827 102.121 75.7452V76.282C102.121 77.3358 102.5 78.2371 103.247 78.9631C103.99 79.6835 104.9 80.0508 105.951 80.0508H123.824V87.8229C123.824 88.6761 124.121 89.4079 124.707 89.9927C125.293 90.5775 126.022 90.8741 126.877 90.8741C127.726 90.8741 128.463 90.5775 129.069 89.9955C129.678 89.4107 129.987 88.679 129.987 87.8229V80.0508H134.17C134.941 80.0508 135.608 79.7853 136.155 79.2626C136.704 78.7371 136.983 78.076 136.983 77.2991C136.983 76.5278 136.706 75.8582 136.162 75.3102ZM123.824 55.3982V74.4852H109.022L123.824 55.3982Z" fill="#48495B"></path></svg><div class="text-[3rem] font-extrabold text-gray-800 mt-10">Oops,</div><div class="text-lg font-medium text-gray-600">We can&#x27;t find the page you are looking for.</div><a class="bg-primary !text-white font-medium px-4 py-2 rounded-sm mt-6" alt="Namma Yatri Home" href="/">Go back to homepage</a></div></astro-island>
+    <script>
+      if (screen.width >= 1280 && screen.height <= 650) {
+        const boxes = document.querySelectorAll(".snapStart");
+        const paddingClass = document.querySelectorAll(".paddingClass");
+
+        boxes.forEach((box) => {
+          // ✅ Remove class from each element
+          box.classList.remove("xl:snap-start");
+          box.classList.remove("xl:px-48");
+          box.classList.add("xl:px-20");
+          box.classList.remove("xl:h-screen");
+          box.classList.add("xl:pt-20");
+          box.classList.add("xl:pb-20");
+        });
+        paddingClass.forEach((box) => {
+          box.classList.remove("xl:px-48");
+        });
+        const homeSection = document.querySelector(".home-section");
+        homeSection.classList.remove("xl:pt-20");
+        homeSection.classList.remove("xl:pb-20");
+        if (window.location.pathname == "/") {
+          const HomeLanding = document.querySelector(".homeLanding");
+          HomeLanding.classList.remove("md:mt-30");
+        }
+      }
+      if (
+        window.location.pathname == "/challenge/" ||
+        window.location.pathname == "/challenge"
+      ) {
+        if (screen.width >= 1536) {
+          document.body.style.overflow = "hidden";
+        } else {
+          document.body.style.overflow = "auto";
+        }
+      }
+      const navbar = document.querySelector(".mobileNavBar");
+      const homeNavbar = document.querySelector(".sectionNavbar");
+      const navbarMobile = document.querySelector(".navbar-mobile");
+      const navbarHeadline = document.querySelector(".navbar-headline");
+      if (
+        window.location.pathname !== "/open/" &&
+        window.location.pathname !== "/challenge/" &&
+        window.location.pathname !== "/open" &&
+        window.location.pathname !== "/challenge" &&
+        window.location.pathname !== "/plans" &&
+        window.location.pathname !== "/reflection" &&
+        window.location.pathname !== "/refer/" &&
+        window.location.pathname !== "/refer/" &&
+        window.location.pathname !== "/track/" &&
+        window.location.pathname !== "/details/" &&
+        window.location.pathname !== "/track" &&
+        window.location.pathname !== "/journey/" &&
+        window.location.pathname !== "/details" &&
+        window.location.pathname !== "/journey" &&
+        window.location.pathname !== "/t/"
+      ) {
+        window.onscroll = () => {
+          if (window.scrollY > 1) {
+            homeNavbar.classList.remove("block");
+            homeNavbar.classList.add("hidden");
+            navbarMobile.classList.add("px-4");
+            navbar.classList.remove("hidden");
+            navbar.classList.add("block");
+            navbar.classList.add("bg-[#2C2F3A]");
+          } else {
+            navbarMobile.classList.remove("px-4");
+            homeNavbar.classList.add("block");
+            homeNavbar.classList.remove("hidden");
+            navbar.classList.remove("block");
+            navbar.classList.add("hidden");
+            navbar.classList.remove("bg-[#2C2F3A]");
+          }
+        };
+      }
+    </script>
+
+    <!-- Meta Pixel Code -->
+
+    <noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=581586863650859&ev=PageView&noscript=1"></noscript>
+    <!-- End Meta Pixel Code -->
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+      gtag("js", new Date());
+      gtag("config", "G-9VWWWT00EL");
+    </script>
+    <script>
+      let astroCodes = document.getElementsByClassName("astro-code");
+
+      for (let index = 0; index < astroCodes.length; index++) {
+        const astroCode = astroCodes[index];
+        // console.log(astroCode);
+
+        const copyBtn = document.createElement("button");
+        copyBtn.innerText = "Copy";
+        copyBtn.className =
+          "text-white bg-gray-700 hover:bg-gray-600 py-1 px-2 rounded-md text-sm";
+        copyBtn.onclick = (_) => {
+          let lines = astroCode.children[0].children;
+          let codeSnipet = "";
+          for (let index = 0; index < lines.length; index++) {
+            let words = lines[index].children;
+            let line = "";
+            for (let k = 0; k < words.length; k++) {
+              line = line + words[k].innerText;
+            }
+            codeSnipet = codeSnipet + "\n" + line;
+          }
+
+          console.log(codeSnipet);
+          navigator.clipboard.writeText(codeSnipet);
+          copyBtn.innerText = "Copied!";
+          setTimeout((_) => (copyBtn.innerText = "Copy"), 1000);
+        };
+
+        astroCode.append(copyBtn);
+      }
+    </script>
+  </body>
+  
+</html>
