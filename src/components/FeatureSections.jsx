@@ -41,37 +41,38 @@ export default function FeatureSections() {
           id={s.id}
           className={` ${s.dark ? "bg-[#2c2f3a]" : "bg-[#f1f1f1]"}`}
         >
-          <div className=" flex h-screen w-full  page-px">
+          <div className="flex flex-col lg:flex-row h-[100%] lg:h-fit w-full page-px max-[1338px]:pt-[2.5rem] justify-center items-center max-[1338px]:pb-[5rem]">
             {/* text — left */}
-            <div className={`flex-1 ${s.cls.h}`}>
+            <div className={`flex-1 w-full ${s.cls.h}`}>
               <Heading
                 top={s.titleTop}
                 bottom={s.titleBottom}
                 dark={s.dark}
-                className="mt-[0.45rem]  text-[50px] mr-5"
+                className="min-[1339px]:mt-[0.45rem] text-[48px] min-[1339px]:text-[50px] mr-5"
               />
               <p
-                className={`mt-[3.3rem] max-w-md font-light leading-9 tracking-wide text-[22px] mb-8 ${
-                  s.dark ? "text-white/70" : "text-[#868b98]"
-                }`}
+                className={`mt-[3.25rem] font-light text-[20px] min-[1339px]:text-[22.4px]  text-[#868b98] mr-7 ${s.cls.p}`}
               >
                 {s.body}
               </p>
-              <DownloadBtn />
+              <div className="">
+                {" "}
+                <DownloadBtn />
+              </div>
             </div>
             {/* image — right */}
-            <div className="flex-1 h-full pt-[11rem] pl-[10rem]">
+            <div className="flex-1 h-full ">
               <img
                 src={s.img}
                 alt={s.titleBottom}
-                className=" w-[50rem] h-[17rem] "
+                className={`${s.cls.img} min-[1339px]:ml-[4.35rem] ml-[2.35rem]`}
               />
             </div>
           </div>
         </section>
       ))}
 
-      <section id="open" className="bg-[#2c2f3a] h-screen">
+      <section id="open" className="bg-[#2c2f3a] lg:h-screen">
         <div className="flex w-full flex-col  page-px">
           <div className="flex-1">
             <Heading

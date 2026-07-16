@@ -107,7 +107,11 @@ export const FEATURE_SECTIONS = [
     body: "Yatri Sathi is a Direct-to-Driver app. There is no commission or middle-men. What you pay goes 100% to the Driver and their family!",
     img: "/img/autoMap-YatriSathi.png",
     dark: false,
-    cls: { h: "mt-[5.5rem]" },
+    cls: {
+      h: "min-[1339px]:mt-[5.5rem]",
+      p: "min-[1339px]:mb-[1.95rem] min-[1339px]:leading-[1.61] leading-[1.4] mb-[2.1rem]",
+      img: "min-[1339px]:w-[443px] min-[1339px]:h-[295px] w-[557px] h-[372.14px] min-[1339px]:mt-[5.86rem]",
+    },
   },
   {
     id: "safe",
@@ -116,7 +120,11 @@ export const FEATURE_SECTIONS = [
     body: "Blazingly fast, super-easy app to book rides. Door-step pickups by trusted drivers for your safe ride.",
     img: "/img/onboarding-YatriSathi.png",
     dark: true,
-    cls: { h: "mt-[8.2rem]" },
+    cls: {
+      h: "min-[1339px]:mt-[8.2rem]",
+      p: "mb-[1.97rem] min-[1339px]:leading-[1.6] leading-[1.4]",
+      img: "min-[1339px]:w-[443px] min-[1339px]:h-[313px] w-[557px] h-[392.69px] min-[1339px]:mt-[8.6rem] ",
+    },
   },
   {
     id: "govt",
@@ -125,7 +133,7 @@ export const FEATURE_SECTIONS = [
     body: "A customer friendly app by the Govt. of WB in collaboration with leading tech companies. Creating a symbiotic community.",
     img: "/img/driver-YatriSathi.png",
     dark: false,
-    cls: { h: "mt-[7.05rem]" },
+    cls: { h: "min-[1339px]:mt-[7.05rem]" },
   },
 ];
 

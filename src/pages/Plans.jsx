@@ -2,16 +2,18 @@ import { Check } from "lucide-react";
 import FaqAccordion from "../components/FaqAccordion";
 
 import { PLANS_HERO, STORE_LINKS } from "../data/content";
+import Navbar from "../components/Navbar";
 
 export default function Plans() {
   return (
     <>
       {/* Dark hero — matches the transparent navbar */}
       <section className="bg-[#2c2f3a]">
-        <div className="flex w-full flex-col items-center gap-10 pb-16 pt-28 lg:flex-row lg:gap-16 lg:pb-24 lg:pt-32 pl-[12rem]">
+        <Navbar />
+        <div className="flex w-full flex-col items-center gap-10 pb-16 pt-10 nav:pt-32 lg:flex-row lg:gap-16 lg:pb-24 page-px lg:pr-0 lg:pl-[12rem]">
           {/* left — copy */}
           <div className="flex-1">
-            <h1 className="text-[54px] font-semibold leading-light tracking-light text-white mt-5">
+            <h1 className="text-[36px] lg:text-[54px] font-semibold leading-light tracking-light text-white mt-5">
               {PLANS_HERO.title}
             </h1>
             <p className="mt-4 max-w-lg text-[20px]  text-white/70 ">
@@ -35,7 +37,7 @@ export default function Plans() {
               <img
                 src={PLANS_HERO.img}
                 alt="Yatri Sathi driver"
-                className="w-[470px] h-auto object-contain mr-[-0.1rem] mt-[2.5rem]"
+                className="w-full max-w-[470px] h-auto object-contain mr-[-0.1rem] mt-[2.5rem]"
               />
             </div>
           </div>

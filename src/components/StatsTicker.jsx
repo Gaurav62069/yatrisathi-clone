@@ -5,8 +5,8 @@ export default function StatsTicker() {
   const items = [...TICKER_STATS, ...TICKER_STATS];
 
   return (
-    <div className="bg-[#111111] py-[1.02rem]">
-      <div className="w-[38rem] mx-auto overflow-hidden">
+    <div className=" bg-[#111111] py-[1.02rem]">
+      <div className="w-full max-w-[38rem] mx-auto overflow-hidden">
         <div className="flex w-max whitespace-nowrap animate-[marquee_13s_linear_infinite] will-change-transform">
           {items.map((s, i) => (
             <span key={i} className="mx-2 text-white shrink-0">

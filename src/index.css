@@ -30,7 +30,7 @@ body {
 }
 
 /* ---- Full-height section snap scrolling (desktop only) ---- */
-@media (min-width: 768px) {
+@media (min-width: 1339px) {
   body {
     overflow: hidden; /* the inner container scrolls instead of the page */
   }
@@ -38,7 +38,7 @@ body {
   .snap-container {
     height: 100vh;
     overflow-y: scroll;
-    scroll-snap-type: y proximity;
+    scroll-snap-type: y mandatory;
   }
 
   /* every section becomes a full-window slide */
@@ -64,31 +64,38 @@ body {
 }
 
 /* On mobile: normal page scroll, sections size to their content */
-@media (max-width: 767px) {
+@media (max-width: 1338px) {
   .snap-container {
     height: auto;
     overflow: visible;
+    overflow-x: clip;
   }
 }
 
 /* Page horizontal padding — matches the original site (px-4 / md:px-20 / xl:px-48) */
 .page-px {
-  padding-left: 1.5rem;
-  padding-right: 1.5rem;
+  padding-left: 5rem;
+  padding-right: 5.75rem;
 }
 @media (min-width: 768px) {
   .page-px {
     padding-left: 5rem;
-    padding-right: 5rem;
+    padding-right: 5.75rem;
   }
 }
-@media (min-width: 1280px) {
+@media (min-width: 1339px) {
   .page-px {
     padding-left: 12rem;
     padding-right: 14.75rem;
   }
 }
-
+@media (min-width: 1700px) {
+  .page-px {
+    max-width: 1700px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+}
 /* thin custom scrollbar */
 ::-webkit-scrollbar {
   display: none;

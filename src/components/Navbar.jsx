@@ -8,13 +8,13 @@ export default function Navbar() {
   const [open, setOpen] = useState(false);
 
   const linkClass = ({ isActive }) =>
-    `text-[20px]  transition-colors hover:text-[#fcc32c] ${
+    `min-[1339px]:text-[20px]  transition-colors hover:text-[#fcc32c] ${
       isActive ? "text-[#fcc32c]" : "text-[#f4f4f6]"
     }`;
   const { pathname } = useLocation();
   return (
-    <header className="absolute inset-x-0 top-0 z-40 w-full bg-transparent ">
-      <nav className="flex w-full items-center justify-between pt-6 pb-5 md:py-9 page-px my-1 ">
+    <header className="relative min-[1339px]:absolute min-[1339px]:inset-x-0 min-[1339px]:top-0 z-40 w-full bg-transparent ">
+      <nav className="flex w-full items-center justify-between pt-6 min-[1339px]:pb-5 page-px mt-[1rem]">
         {/* Logo */}
         <NavLink to="/" className="flex items-center">
           <img
@@ -39,7 +39,7 @@ export default function Navbar() {
         </NavLink>
 
         {/* Desktop links (right) */}
-        <ul className="hidden items-center gap-10 lg:flex">
+        <ul className="hidden min-[1339px]:flex items-center gap-10">
           {NAV_LINKS.map((l) => (
             <li key={l.label} className="p-1">
               <NavLink to={l.to} end={l.to === "/"} className={linkClass}>
@@ -51,18 +51,37 @@ export default function Navbar() {
 
         {/* Mobile toggle */}
         <button
-          className="text-white lg:hidden"
+          className="hidden max-[1338px]:block text-white"
           onClick={() => setOpen(!open)}
           aria-label="Toggle menu"
         >
-          {open ? <X size={26} /> : <Menu size={26} />}
+          {open ? (
+            <X size={26} />
+          ) : (
+            <svg
+              height="19"
+              width="24"
+              fill="none"
+              viewBox="0 0 24 19"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <title>Menu</title>
+              <path
+                d="M1.5 17.5H22.5M1.5 9.5H22.5M1.5 1.5H22.5"
+                stroke="white"
+                strokeLinecap="round"
+                strokeLinejoin="round"
+                strokeWidth="1.5"
+              ></path>
+            </svg>
+          )}
         </button>
       </nav>
 
       {/* Mobile menu */}
       {open && (
-        <div className="border-t border-white/10 bg-[#2c2f3a] px-5 py-4 lg:hidden">
-          <ul className="flex flex-col gap-4">
+        <div className="bg-transparent page-px min-[1339px]:hidden">
+          <ul className="mt-4 flex flex-col gap-4">
             {NAV_LINKS.map((l) => (
               <li key={l.label}>
                 <NavLink

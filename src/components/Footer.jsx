@@ -5,10 +5,10 @@ export default function Footer() {
     <footer id="contact" className="bg-[#2c2f3a] text-white">
       {/* Top CTA */}
       <div className="page-px pt-[5rem]">
-        <div className="flex items-center justify-between">
+        <div className="flex flex-col gap-10 lg:flex-row lg:items-center lg:justify-between">
           {/* Left */}
           <div>
-            <h2 className="text-[50px] font-bold leading-[0.95]">
+            <h2 className="text-[32px] lg:text-[50px] font-bold leading-[0.95]">
               Book and move,
               <br />
               anywhere in the city
@@ -20,7 +20,7 @@ export default function Footer() {
             <img
               src="/img/YatriSathiQR.svg"
               alt="QR"
-              className="h-auto w-100"
+              className="h-auto w-48 lg:w-64"
             />
           </div>
         </div>
@@ -29,7 +29,7 @@ export default function Footer() {
         <div className="my-16 h-px w-full bg-white/10" />
 
         {/* Footer Links */}
-        <div className="grid grid-cols-[1fr_1fr_1.5fr_1.6fr] gap-16">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-[1fr_1fr_1.5fr_1.6fr] gap-10 lg:gap-16">
           {FOOTER_COLS.map((col) => (
             <div key={col.heading}>
               <h4 className="text-[15px]  uppercase text-[#e5e7eb]">

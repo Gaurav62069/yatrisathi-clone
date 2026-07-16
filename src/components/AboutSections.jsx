@@ -8,11 +8,11 @@ export default function AboutSections() {
           key={s.title}
           className={s.dark ? "bg-[#2c2f3a]" : "bg-[#f1f1f1]"}
         >
-          <div className=" flex h-screen w-full flex-col items-center gap-10 py-12 lg:flex-row lg:gap-16 lg:py-20 page-px">
+          <div className=" flex h-auto nav:h-screen w-full flex-col items-center gap-10 py-12 lg:flex-row lg:gap-16 lg:py-20 page-px">
             {/* text — left */}
             <div className="flex-1">
               <h1
-                className={`text-[50px] font-bold tracking-tight ${
+                className={`text-[32px] lg:text-[50px] font-bold tracking-tight ${
                   s.dark ? "text-white" : "text-[#454545]"
                 }`}
               >
@@ -25,7 +25,7 @@ export default function AboutSections() {
                 {s.paras.map((p, i) => (
                   <p
                     key={i}
-                    className={`text-[22px] font-light leading-relaxed text-[#868b98]`}
+                    className={`text-[18px] lg:text-[22px] font-light leading-relaxed text-[#868b98]`}
                   >
                     {p}
                   </p>

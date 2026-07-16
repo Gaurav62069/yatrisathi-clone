@@ -13,7 +13,7 @@ export default function FaqAccordion() {
         return (
           <div
             key={i}
-            className="overflow-hidden rounded-lg border border-[#e5e7eb] bg-[#e5e7eb] px-[3rem] py-[1.15rem]"
+            className="overflow-hidden rounded-lg border border-[#e5e7eb] bg-[#e5e7eb] px-6 lg:px-[3rem] py-[1.15rem]"
           >
             <button
               onClick={() => setOpenIdx(isOpen ? -1 : i)}
@@ -22,7 +22,7 @@ export default function FaqAccordion() {
               <span className=" font-semibold text-[#454545] ">{item.q}</span>
               <ChevronDown
                 size={22}
-                className={`shrink-0 text-[#fcc32c]dark transition-transform ${
+                className={`shrink-0 text-[#fcc32c] transition-transform ${
                   isOpen ? "rotate-180" : ""
                 }`}
               />

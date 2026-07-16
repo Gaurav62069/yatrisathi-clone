@@ -10,7 +10,7 @@ export default function HowItWorks() {
       className="bg-[#f1f1f1] flex flex-col justify-start page-px "
     >
       <div className="">
-        <h1 className="text-[50px] font-bold text-[#2c2f3a] mt-3">
+        <h1 className="text-[32px] lg:text-[50px] font-bold text-[#2c2f3a] mt-3">
           How it Works
         </h1>
         <span className="mt-[-0.25rem] block h-[9.3px] w-32 opacity-50  bg-[#ffb738]" />
@@ -34,7 +34,7 @@ export default function HowItWorks() {
       </div>
 
       {/* steps */}
-      <div className="mt-[4.5rem] flex justify-between items-start">
+      <div className="mt-[4.5rem] flex flex-col md:flex-row gap-10 md:gap-4 justify-between items-center md:items-start">
         {RIDER_STEPS.map((s) => (
           <div key={s.title} className="text-center w-[250px]">
             <img
